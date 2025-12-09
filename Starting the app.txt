@@ -1,0 +1,2 @@
+at the terminal prompt:
+type: node index.js
